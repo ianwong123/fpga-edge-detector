@@ -1,7 +1,7 @@
 // this module chains sobel to nms
 // to pass mag_out and dir_out to nms.v
 // to execute nms
-
+// sobel_nms.v
 module sobel_nms # (
     parameter MAX_WIDTH = 640
 ) (
